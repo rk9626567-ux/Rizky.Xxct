@@ -3,149 +3,177 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>𝗥𝗶𝘇𝘇𝘆 | 𝗦𝘁𝗼𝗿𝗲</title>
+<title>Stok Rexzy</title>
 
 <style>
-*{
-  box-sizing:border-box;
-  font-family: Arial, Helvetica, sans-serif;
-}
-
 body{
-  margin:0;
-  background:#000;
-  color:#fff;
-  text-align:center;
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#000;
+    color:#fff;
 }
 
-.container{
-  max-width:420px;
-  margin:auto;
-  padding:20px;
+/* SEARCH */
+.search{
+    margin:15px;
+}
+.search input{
+    width:100%;
+    padding:14px;
+    border-radius:15px;
+    border:none;
+    outline:none;
+    background:#1b1f2a;
+    color:#fff;
 }
 
-/* PROFILE */
-.avatar-box{
-  width:130px;
-  height:130px;
-  margin:20px auto 10px;
-  border-radius:50%;
-  padding:4px;
-  background:linear-gradient(45deg,#ff004c,#ff9f00);
+/* KATEGORI */
+.kategori{
+    display:flex;
+    gap:10px;
+    padding:10px 15px;
+}
+.kategori button{
+    padding:10px 16px;
+    border-radius:20px;
+    border:none;
+    background:#1b1f2a;
+    color:#fff;
+}
+.kategori .active{
+    background:linear-gradient(45deg,#ff4fc3,#b400ff);
 }
 
-.avatar-box img{
-  width:100%;
-  height:100%;
-  border-radius:50%;
-  object-fit:cover;
+/* GRID PRODUK */
+.produk{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+    padding:15px;
 }
 
-h1{
-  margin:10px 0 5px;
-  font-size:26px;
+/* CARD */
+.card{
+    background:#0f1624;
+    border-radius:20px;
+    padding:10px;
+    box-shadow:0 0 15px rgba(255,0,255,.15);
+}
+.card img{
+    width:100%;
+    border-radius:15px;
+}
+.card h3{
+    font-size:14px;
+    margin:10px 0 5px;
+}
+.harga{
+    color:#ff5ccd;
+    font-weight:bold;
+    font-size:16px;
+}
+.tag{
+    display:flex;
+    gap:6px;
+    margin:6px 0;
+}
+.tag span{
+    font-size:11px;
+    padding:4px 8px;
+    border-radius:10px;
+    background:#1b1f2a;
+}
+.card button{
+    width:100%;
+    margin-top:8px;
+    padding:10px;
+    border:none;
+    border-radius:15px;
+    background:linear-gradient(45deg,#ff4fc3,#b400ff);
+    color:#fff;
+    font-weight:bold;
 }
 
-.bio{
-  color:#aaa;
-  font-style:italic;
-  margin-bottom:20px;
+/* NAV BOTTOM */
+.nav{
+    position:fixed;
+    bottom:0;
+    left:0;
+    right:0;
+    background:#0c0f1a;
+    display:flex;
+    justify-content:space-around;
+    padding:10px 0;
 }
-
-/* BUTTONS */
-.btn{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:10px;
-  background:#111;
-  padding:14px;
-  margin:10px 0;
-  border-radius:12px;
-  color:white;
-  text-decoration:none;
-  font-size:16px;
-  transition:0.3s;
+.nav div{
+    text-align:center;
+    font-size:12px;
+    color:#aaa;
 }
-
-.btn:hover{
-  background:#1c1c1c;
+.nav img{
+    width:22px;
+    display:block;
+    margin:auto;
 }
-
-/* SPOTIFY */
-.spotify{
-  margin-top:20px;
-}
-
-/* QR */
-.qr{
-  margin-top:25px;
-}
-
-.qr img{
-  width:200px;
-  border-radius:12px;
-  margin-top:10px;
-}
-
-/* FOOTER */
-footer{
-  margin:30px 0;
-  color:#666;
-  font-size:13px;
+.nav .active{
+    color:#ff5ccd;
 }
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<div class="search">
+    <input type="text" placeholder="Cari akun game...">
+</div>
 
-  <!-- PROFILE -->
-  <div class="avatar-box">
-    <img src="https://i.ibb.co.com/Zpr4R9Qk/IMG-20251213-061606-537.jpg" alt="logo">
-  </div>
+<div class="kategori">
+    <button class="active">Setok Rexzy</button>
+    <button>Rexzy Store</button>
+    <button>Blm ada</button>
+</div>
 
-  <h1>𝗥𝗜𝗭𝗭𝗬 𝗦𝗧𝗢𝗥𝗘</h1>
-  <div class="bio">if only the world knew how i feel</div>
+<div class="produk">
 
-  <!-- BUTTON LINKS -->
-  <a class="btn" href="https://link.dana.id/minta?full_url=https://qr.dana.id/v1/281012092025121541866386" target="_blank">𝐃𝐎𝐍𝐀𝐒𝐈</a>
-  <a class="btn" href="https://t.me/+5ngmCwCFtZ44ZWRl" target="_blank">✈️ 𝐆𝐑𝐔𝐏 𝐓𝐄𝐋𝐄𝐆𝐑𝐀𝐌</a>
+    <div class="card">
+        <img src="https://i.supaimg.com/e2f0e90d-e6a4-43c2-982f-1a83a95dbdc6.png">
+        <h3>STOK F JOKER</h3>
+        <div class="harga">Rp 690.000</div>
+        <div class="tag">
+            <span>Free Fire</span>
+            <span>Log Bind</span>
+        </div>
+          <a href="https://wa.me/62895429491238"_blank">
+            <button>Beli Sekarang</button>
+        </a>
+</div>
 
-  <a class="btn" href="https://wa.me/6283873474932" target="_blank">
-    💬 𝐇𝐔𝐁𝐔𝐍𝐆𝐈 𝐖𝐇𝐀𝐓𝐒𝐀𝐏𝐏 
-  </a>
+    <div class="card">
+        <img src="https://i.supaimg.com/2776824f-0311-4a6f-bb7b-412d180e90da.png">
+        <h3>STOK POKER </h3>
+        <div class="harga">Rp 450.000</div>
+        <div class="tag">
+            <span>Free Fire</span>
+            <span>Log Bind</span>
+        </div>
+  <a href="https://wa.me/62895429491238" target="_blank">
+            <button>Beli Sekarang</button>
+        </a>
+</div>
 
-  <a class="btn" href="https://whatsapp.com/channel/0029VbBpkuJ9Bb5rzfanGs46" target="_blank">
-    📢 𝐒𝐀𝐋𝐔𝐑𝐀𝐍 𝐖𝐀
-  </a>
-
-  <a class="btn" href="https://youtube.com/@rizkykiki-y8v?si=lj3qnQQ5dySl-QT1" target="_blank">▶️ 𝐘𝐔𝐓𝐔𝐁</a>
-  <a class="btn" href="https://www.tiktok.com/@ryzzxmodz?_r=1&_t=ZS-92AqPXFxBqB" target="_blank">🎵 𝐓𝐈𝐊𝐓𝐎𝐊</a>
-
-  <!-- SPOTIFY ARTIST -->
-  <div class="spotify">
-    <iframe 
-      src="https://open.spotify.com/embed/artist/62mDZGBx9APuQGEoXFX6w5"
-      width="100%"
-      height="300"
-      frameborder="0"
-      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-      loading="lazy"
-      style="border-radius:12px">
-    </iframe>
-  </div>
-  <!-- QR CODE -->
-  <div class="qr">
-    <h1>𝗦𝗖𝗔𝗡 𝗤𝗥, 𝗤𝗥 𝗡𝗬 𝗞𝗘 𝗞𝗘𝗖𝗜𝗟𝗔𝗡 𝗭𝗢𝗠𝗠 𝗔𝗝 𝗤𝗥 𝗡𝗬𝗔</h1>
-    <img src="https://i.ibb.co.com/xtQsT5gY/IMG-20251213-073359-920.jpg" alt="QR Code">
-  </div>
-
-  <footer>
-    © 2022 𝗿𝗶𝘇𝘇𝘆 · All Rights Reserved
-  </footer>
-
+<div class="nav">
+    <div>
+        <img src="https://i.supaimg.com/842698e0-2bc8-41aa-a445-03b8d1adcfa6.png">
+        Bantuan
+    </div>
+    <div class="active">
+        <img src="https://i.supaimg.com/45e88d46-e035-4831-bd45-32969af2589d.png">
+        STOK EPEP
+    </div>
+    <div>
+        <img src="https://i.supaimg.com/5e91afea-4288-484d-8189-97124a715cde.png">
+        Masuk
+    </div>
 </div>
 
 </body>
